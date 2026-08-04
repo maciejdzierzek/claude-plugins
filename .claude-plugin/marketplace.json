@@ -13,8 +13,8 @@
       "name": "kling-ai-prompt-generator",
       "displayName": "Kling AI Prompt Generator",
       "source": {
-        "source": "github",
-        "repo": "maciejdzierzek/kling-ai-prompt-generator",
+        "source": "url",
+        "url": "https://github.com/maciejdzierzek/kling-ai-prompt-generator.git",
         "ref": "v1.2.0"
       },
       "version": "1.2.0",
@@ -41,8 +41,8 @@
       "name": "nano-banana-prompt-generator",
       "displayName": "Nano Banana Prompt Generator",
       "source": {
-        "source": "github",
-        "repo": "maciejdzierzek/nano-banana-prompt-generator",
+        "source": "url",
+        "url": "https://github.com/maciejdzierzek/nano-banana-prompt-generator.git",
         "ref": "v1.2.0"
       },
       "version": "1.2.0",
