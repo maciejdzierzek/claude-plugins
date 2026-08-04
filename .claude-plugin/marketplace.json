@@ -1,0 +1,69 @@
+{
+  "name": "maciejdzierzek",
+  "metadata": {
+    "description": "Claude skills and plugins by Maciej Dzierżek - AI tools for creators and businesses."
+  },
+  "owner": {
+    "name": "Maciej Dzierżek",
+    "email": "kontakt@maciejdzierzek.com",
+    "url": "https://maciejdzierzek.com"
+  },
+  "plugins": [
+    {
+      "name": "kling-ai-prompt-generator",
+      "displayName": "Kling AI Prompt Generator",
+      "source": {
+        "source": "github",
+        "repo": "maciejdzierzek/kling-ai-prompt-generator",
+        "ref": "v1.2.0"
+      },
+      "version": "1.2.0",
+      "description": "Write and improve prompts for Kling AI video generation and pick the right Kling model. Covers VIDEO 3.0, VIDEO 3.0 Turbo, VIDEO 3.0 Omni (including video editing), Motion Control, Avatar 2.0 talking avatars, multi-shot storyboards, Element Reference, Voice Control, native audio, first/last frame control, credit and API costs.",
+      "author": {
+        "name": "Maciej Dzierżek",
+        "url": "https://maciejdzierzek.com"
+      },
+      "homepage": "https://maciejdzierzek.com/narzedzia/generator-kling-ai",
+      "repository": "https://github.com/maciejdzierzek/kling-ai-prompt-generator",
+      "license": "MIT",
+      "category": "media",
+      "keywords": [
+        "kling",
+        "video",
+        "ai-video",
+        "prompt-engineering",
+        "image-to-video",
+        "text-to-video",
+        "avatar"
+      ]
+    },
+    {
+      "name": "nano-banana-prompt-generator",
+      "displayName": "Nano Banana Prompt Generator",
+      "source": {
+        "source": "github",
+        "repo": "maciejdzierzek/nano-banana-prompt-generator",
+        "ref": "v1.2.0"
+      },
+      "version": "1.2.0",
+      "description": "Write and improve prompts for Nano Banana - Google's Gemini image generation models. Covers Nano Banana 2 (gemini-3.1-flash-image), Nano Banana 2 Lite (gemini-3.1-flash-lite-image), Nano Banana Pro (gemini-3-pro-image) and the deprecated legacy gemini-2.5-flash-image, plus conversational editing, up to 14 reference images, video-to-image, in-image translation, search grounding, YouTube thumbnails and infographics.",
+      "author": {
+        "name": "Maciej Dzierżek",
+        "url": "https://maciejdzierzek.com"
+      },
+      "homepage": "https://maciejdzierzek.com/narzedzia/generator-nano-banana",
+      "repository": "https://github.com/maciejdzierzek/nano-banana-prompt-generator",
+      "license": "MIT",
+      "category": "media",
+      "keywords": [
+        "nano-banana",
+        "gemini",
+        "image-generation",
+        "prompt-engineering",
+        "photo-editing",
+        "thumbnails",
+        "infographics"
+      ]
+    }
+  ]
+}
