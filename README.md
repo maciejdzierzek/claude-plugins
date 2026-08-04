@@ -10,7 +10,9 @@ Then:
 
 ```bash
 /plugin install kling-ai-prompt-generator@maciejdzierzek
+/plugin install seedance-prompt-generator@maciejdzierzek
 /plugin install nano-banana-prompt-generator@maciejdzierzek
+/plugin install z-image-prompt-generator@maciejdzierzek
 ```
 
 Or browse them interactively with `/plugin`.
@@ -19,8 +21,12 @@ Or browse them interactively with `/plugin`.
 
 | Plugin | What it does | Source repo |
 |---|---|---|
-| **kling-ai-prompt-generator** | Prompts for Kling AI video generation - image-to-video, text-to-video, multi-shot storyboards, talking avatars, motion transfer, video editing. Picks the right model and prices the job. | [kling-ai-prompt-generator](https://github.com/maciejdzierzek/kling-ai-prompt-generator) |
+| **kling-ai-prompt-generator** | Prompts for Kling AI video - image-to-video, text-to-video, multi-shot storyboards, talking avatars, motion transfer, video editing. Picks the right model and prices the job. | [kling-ai-prompt-generator](https://github.com/maciejdzierzek/kling-ai-prompt-generator) |
+| **seedance-prompt-generator** | Prompts for ByteDance Seedance 2.0 video - shot storyboards, native audio and lip-sync, reference assets, video editing and extension. Includes the official fixes for face drift and stray subtitles. | [seedance-prompt-generator](https://github.com/maciejdzierzek/seedance-prompt-generator) |
 | **nano-banana-prompt-generator** | Prompts for Nano Banana, Google's Gemini image models - generation, conversational editing, thumbnails, infographics, video-to-image, in-image translation. Picks the right model and prices the job. | [nano-banana-prompt-generator](https://github.com/maciejdzierzek/nano-banana-prompt-generator) |
+| **z-image-prompt-generator** | Prompts for Z-Image, Alibaba's open-weights local image model. Leads with the Turbo-vs-base fork: on Turbo, negative prompts are inert and seeds barely vary. | [z-image-prompt-generator](https://github.com/maciejdzierzek/z-image-prompt-generator) |
+
+Two for video, two for images - one paid API and one open/self-hosted option in each pair.
 
 This repository holds the catalogue only. Each plugin lives in its own repository and is pinned here to a released tag, so what you install is a specific reviewed version, not whatever happens to be on the default branch.
 
