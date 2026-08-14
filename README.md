@@ -39,7 +39,7 @@ If you previously ran `/plugin marketplace add maciejdzierzek/kling-ai-prompt-ge
 ## Also available without Claude Code
 
 - **Claude.ai and Claude Desktop:** download the skill ZIP from a plugin's Releases page, then **Customize > Skills** → **"+"** → **Upload a skill**. Requires code execution enabled in **Settings > Capabilities**.
-- **Interactive web generators**, no install and no API key: [Kling](https://maciejdzierzek.com/narzedzia/generator-kling-ai) · [Nano Banana](https://maciejdzierzek.com/narzedzia/generator-nano-banana)
+- **Interactive web generator**, no install and no API key - all four models in one place: [Kling](https://maciejdzierzek.com/narzedzia/generator-promptow/?model=kling) · [Nano Banana](https://maciejdzierzek.com/narzedzia/generator-promptow/?model=nano-banana) · [Seedance](https://maciejdzierzek.com/narzedzia/generator-promptow/?model=seedance) · [Z-Image](https://maciejdzierzek.com/narzedzia/generator-promptow/?model=z-image)
 
 ## How these skills are maintained
 
@@ -51,7 +51,7 @@ Each skill carries a "Verification & Sources" section listing what was checked a
 
 Built by [Maciej Dzierżek](https://maciejdzierzek.com) - consultant, trainer and creator from Poland, working on AI in day-to-day business workflows.
 
-- All AI tools: [maciejdzierzek.com/narzedzia](https://maciejdzierzek.com/narzedzia)
+- All AI tools: [maciejdzierzek.com/narzedzia](https://maciejdzierzek.com/narzedzia/)
 
 ## License
 
